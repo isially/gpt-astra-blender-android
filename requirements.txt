@@ -1,0 +1,6 @@
+# Python 3.12. For the motion-compensated upscale, install a CUDA build
+# of PyTorch separately (tested with torch 2.8.0+cu128).
+numpy>=2.0,<3
+opencv-python>=4.10,<6
+Pillow>=11,<13
+scipy>=1.14,<2
